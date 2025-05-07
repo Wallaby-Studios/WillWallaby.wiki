@@ -1,4 +1,4 @@
-| Animal Name | Ability Name   | Ability Description              | Implementation Status |
-| ----------- | -------------- | -------------------------------- | --------------------- |
-| Wallaby     | Double Jump    | Able to jump twice in a row      | ✅ Done              |
-| Gecko       | Wall Climb     | Can walk on walls                | ✅ Done              |
+| Animal Name | Movement Description         | Implementation Status |
+| ----------- | ---------------------------- | --------------------- |
+| Wallaby     | Double Jump                  | ✅ Done              |
+| Gecko       | Cannot jump, can climb walls | ✅ Done              |
